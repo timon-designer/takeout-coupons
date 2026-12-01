@@ -13,8 +13,8 @@ Open the page → tap the copy button → open the matching app to claim.
 2. Tap **复制口令** (copy code) on any coupon — the full code goes to your clipboard.
 3. Open Meituan / Taobao / JD — the app detects the code from the clipboard and offers the coupon.
 
-> The page UI is in Chinese. Only two button labels matter: 复制口令 = copy code, 已复制 ✓ = copied.
-> Gray notes = restricted entries (new users only / night hours / student) or paid bundles — marked as such, do not treat paid entries as free coupons.
+> Copy buttons are labeled 复制口令 (copy code) and 再次复制 (copy again). If automatic copying fails, retry or press and hold the displayed code to copy it manually.
+> Free coupons come first. Restricted offers and paid bundles are labeled in a section below.
 
 ## How it works
 
